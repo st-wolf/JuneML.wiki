@@ -22,3 +22,4 @@
 1. Краткое руководство по markdown с примерами: <https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet>
 2. Еще одно от github: <https://help.github.com/articles/github-flavored-markdown/>
 3. Милый online markdown редактор: <http://dillinger.io/>
+4. Сборка Python с пакетами для datascience: <http://continuum.io/downloads>
