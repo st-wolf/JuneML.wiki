@@ -8,6 +8,7 @@
 ## Part 1. Logistic Regression + Regularization
 
 1. Реализация базовой версии (предложенной Andrew Ng)
+   1. Формирование Feature Matrix - 10.06
 2. Реализация различных алгоритмов минимизации:
     * Градиентный спуск (Gradient descent)
     * Метод сопряженных градиентов (Conjugate gradient)
