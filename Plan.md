@@ -23,3 +23,4 @@
 2. Еще одно от github: <https://help.github.com/articles/github-flavored-markdown/>
 3. Милый online markdown редактор: <http://dillinger.io/>
 4. Сборка Python с пакетами для datascience: <http://continuum.io/downloads>
+5. Начать можно с руководства от kaggle: [Getting Started with Python]<https://www.kaggle.com/c/titanic/details/getting-started-with-python>, [Getting Started with Python II]<https://www.kaggle.com/c/titanic/details/getting-started-with-python-ii>
